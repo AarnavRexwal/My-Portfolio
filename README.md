@@ -2,7 +2,7 @@
 
 Personal portfolio of **Aarnav Rexwal**, a Java and Spring Boot developer from Lucknow, India. Final-year B.Tech (Computer Science) student at DSMNRU who completed an IT Application Development & Support internship at Transsion India (Aug–Nov 2026).
 
-**Live site:** _add your Vercel link here after deploying_
+**Live site:** [aarnavrexwal-portfolio-xi-six-22.vercel.app](https://aarnavrexwal-portfolio-xi-six-22.vercel.app/)
 
 ## What's on the site
 
